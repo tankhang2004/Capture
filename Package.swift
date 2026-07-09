@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "CaptureGuard",
-            url: "PASTE_YOUR_GITHUB_RELEASE_ZIP_URL_HERE",
-            checksum: "PASTE_YOUR_COMPUTED_CHECKSUM_HERE"
+            url: "https://github.com/tankhang2004/Capture",
+            checksum: "3dcf41e8c17e87b7d3f99962c0f5ce0dc78c64c09bb93ff4d61a85165c54645a"
         )
     ]
 )
